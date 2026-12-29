@@ -1,0 +1,13 @@
+{
+  "name": "cportz-client-portal",
+  "version": "1.0.0",
+  "description": "Connect Gemini CLI to your CPortz B2B customer or partner portal via OAuth 2.1 — browse negotiated pricing, check stock, track orders & LTL freight, request COA/SDS docs, review S3 proofs, and prepare human-approved reorder drafts.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "cportz-client-portal": {
+      "url": "https://cportz.com/api/portal/mcp",
+      "type": "http",
+      "timeout": 60000
+    }
+  }
+}
